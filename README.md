@@ -1,2 +1,2 @@
-# -alculationOfFinishingMaterials
+# CalculationOfFinishingMaterials
 Lab Work 2
